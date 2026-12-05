@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Bounty entry: a one-sentence forecast for next week, written to /output/entry.txt.
 """One Line on Next Week: Bitcoin and AI Agents.
 
 Writes one punchy sentence predicting what Bitcoin and AI agents do next
