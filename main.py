@@ -6,6 +6,7 @@ Writes one punchy sentence predicting what Bitcoin and AI agents do next
 week to /output/entry.txt, per the make.fun competition gate:
 UTF-8 text, 1-280 characters, not only whitespace, a single sentence.
 """
+# This little script drops a single bold prediction about crypto and autonomous software into a plain text file.
 
 import os
 
